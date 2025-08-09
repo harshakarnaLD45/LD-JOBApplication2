@@ -1,0 +1,697 @@
+/* Onboarding Page Styles */
+
+
+@font-face {
+  font-family: ppneuemontreal;
+  src: url(../../public/ppneuemontreal-book.otf);
+}
+
+@font-face {
+  font-family: ppneuemontreal-thin;
+  src: url(../../public/ppneuemontreal-thin.otf);
+}
+
+@font-face {
+  font-family: ppneuemontreal-medium;
+  src: url(../../public/ppneuemontreal-medium.otf);
+}
+
+* {
+  font-family: ppneuemontreal;
+}
+
+body {
+  background: #10100F;
+}
+
+
+
+
+.onboarding-container {
+  min-height: 95vh;
+  /* background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+.onboarding-card {
+  background: white;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  overflow: hidden;
+  /* padding-top: ; */
+  width: 100%;
+  max-width: 750px;
+  animation: slideUp 0.6s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.header {
+padding: 20px 40px;
+  text-align: center;
+  /* margin-bottom: 40px; */
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.header h1 {
+  color: whitesmoke;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  -webkit-background-clip: text;
+  /* -webkit-text-fill-color: transparent; */
+  background-clip: text;
+}
+
+/* Progress Bar */
+.progress-container {
+  margin-bottom: 30px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background-color: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.progress-text {
+  font-size: 0.9rem;
+  color: #666;
+  font-weight: 500;
+}
+
+/* Step Content */
+.step-content {
+  margin-bottom: 40px;
+  animation: fadeIn 0.4s ease-in;
+  width: 100%;
+  padding-right :10px ;
+
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.step-content h2 {
+  color: #333;
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.step-content p {
+  color: #666;
+  font-size: 1rem;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* Form Groups */
+.form-group {
+  margin-bottom: 35px;
+  width: auto;
+  /* padding: 0 5px; */
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  color: #333;
+  /* margin-bottom: 8px; */
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 0px;
+  padding-left: 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background-color: #fafafa;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #667eea;
+  background-color: white;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* Radio Button Styles */
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  margin-top: 10px;
+}
+
+.radio-label {
+  display: flex;
+  align-content: center;
+  flex-direction: row;
+  font-weight: normal;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.radio-label:hover {
+  color: #667eea;
+}
+
+.radio-label input[type="radio"] {
+  margin-right: 12px;
+  min-width: 16px;
+  cursor: pointer;
+  position: relative;
+  top: 3px;
+  /* margin-top: 5px; */
+  width: 16px;
+  height: 16px;
+  accent-color: #667eea;
+}
+
+.radio-label span {
+  display:inline-flex;
+  text-align: left;
+  /* margin-bottom: 5px; */
+  line-height: 1.4;
+  flex: 1;
+}
+
+/* Checkbox Styles */
+.checkbox-group {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  background-color: #fafafa;
+  font-weight: 500;
+}
+
+.checkbox-label:hover {
+  border-color: #667eea;
+  background-color: #f0f4ff;
+}
+
+.checkbox-label input[type="checkbox"] {
+  display: none;
+}
+
+.checkmark {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  margin-right: 12px;
+  position: relative;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.checkbox-label input[type="checkbox"]:checked + .checkmark {
+  background-color: #667eea;
+  border-color: #667eea;
+}
+
+.checkbox-label input[type="checkbox"]:checked + .checkmark::after {
+  content: '✓';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+/* Summary Section */
+.summary {
+  background-color: #f8f9ff;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+  margin-top: 20px;
+}
+
+.summary h3 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.summary p {
+  margin-bottom: 8px;
+  color: #555;
+}
+
+/* Button Styles */
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 40px;
+}
+
+.btn {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 120px;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  /* box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3); */
+}
+
+.btn-secondary {
+  background-color: #f5f5f5;
+  color: #666;
+  border: 2px solid #e0e0e0;
+}
+
+.btn-secondary:hover {
+  background-color: #e9e9e9;
+  border-color: #ccc;
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #28a745, #20c997);
+  color: white;
+}
+
+.btn-success:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(40, 167, 69, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .onboarding-container {
+    padding: 10px;
+  }
+  
+
+  
+  .header h1 {
+    font-size: 2rem;
+  }
+  
+  .checkbox-group {
+    grid-template-columns: 1fr;
+  }
+  
+  .button-group {
+    flex-direction: column;
+  }
+  
+  .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .onboarding-container {
+    padding: 8px;
+    min-height: 100vh;
+  }
+  
+  .onboarding-card {
+    /* padding: 16px 12px; */
+    border-radius: 12px;
+    max-width: 100%;
+  }
+  
+ 
+  
+  .header h1 {
+    font-size: 1.8rem;
+    margin-bottom: 16px;
+  }
+  
+  .progress-container {
+    margin-bottom: 20px;
+  }
+  
+  .progress-bar {
+    height: 6px;
+  }
+  
+  .progress-text {
+    font-size: 0.8rem;
+  }
+  
+  .step-content {
+    margin-bottom: 24px;
+    padding-right: 0;
+  }
+  
+  .step-content h2 {
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+  }
+  
+  .step-content p {
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+  }
+  
+  .form-group {
+    margin-bottom: 35px;
+  }
+  
+  .form-group label {
+    font-size: 0.9rem;
+    /* top: 10px; */
+    /* margin-bottom: 6px; */
+  }
+  
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    padding: 10px 12px;
+    font-size: 0.9rem;
+    border-radius: 6px;
+    min-height: 44px;
+  }
+  
+  .radio-group {
+    gap: 0;
+    margin-top: 8px;
+  }
+  
+  .radio-label {
+    /* padding: 6px 0; */
+    font-size: 1rem;
+    min-height: 0;
+    height: 25px;
+    top: 10px;
+    align-items: center;
+  }
+  .radio-label span {
+    font-size: 14px;
+  }
+  .radio-label input[type="radio"] {
+    margin-right: 10px;
+    min-width: 18px;
+    min-height: 18px;
+    top: 7px;
+  }
+  
+  .checkbox-group {
+    gap: 10px;
+    margin-top: 15px;
+  }
+  
+  .checkbox-label {
+    padding: 10px;
+    font-size: 0.85rem;
+    border-radius: 6px;
+    min-height: 44px;
+  }
+  
+  .checkmark {
+    width: 18px;
+    height: 18px;
+    margin-right: 10px;
+  }
+  
+  .summary {
+    padding: 16px;
+    margin-top: 16px;
+  }
+  
+  .summary h3 {
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+  }
+  
+  .summary p {
+    font-size: 0.85rem;
+    margin-bottom: 6px;
+  }
+  
+  .button-group {
+    margin-top: 24px;
+    gap: 8px;
+    flex-direction: column;
+  }
+  
+  .btn {
+    padding: 10px 16px;
+    font-size: 0.9rem;
+    min-width: 100px;
+    border-radius: 6px;
+    width: 100%;
+    min-height: 44px;
+  }
+  
+  .btn-primary,
+  .btn-success {
+    order: -1;
+  }
+}
+
+@media (max-width: 480px) {
+  .onboarding-container {
+    padding: 4px;
+  }
+  
+  .onboarding-card {
+    /* padding: 12px 8px; */
+    border-radius: 8px;
+  }
+  
+  .header h1 {
+    font-size: 1.6rem;
+    margin-bottom: 12px;
+  }
+  
+  .step-content h2 {
+    font-size: 1.3rem;
+  }
+  
+  .step-content p {
+    font-size: 0.85rem;
+  }
+  
+  .form-group {
+    margin-bottom: 36px;
+  }
+  
+  .form-group label {
+    font-size: 0.85rem;
+  }
+  
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    padding: 8px 10px;
+    font-size: 0.85rem;
+  }
+  
+  .radio-group {
+    gap: 4px;
+    margin-top: 6px;
+  }
+  
+  .radio-label {
+    padding: 4px 0;
+    font-size: 0.85rem;
+    min-height: 0;
+  }
+  
+  .radio-label input[type="radio"] {
+    margin-right: 8px;
+    min-width: 16px;
+    min-height: 16px;
+  }
+  
+  .checkbox-label {
+    padding: 8px;
+    font-size: 0.8rem;
+  }
+  
+  .checkmark {
+    width: 16px;
+    height: 16px;
+    margin-right: 8px;
+  }
+  
+  .btn {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+  
+  .summary {
+    padding: 12px;
+  }
+  
+  .summary h3 {
+    font-size: 1rem;
+  }
+  
+  .summary p {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 360px) {
+  
+  
+  .header h1 {
+    font-size: 1.4rem;
+  }
+  
+  .step-content h2 {
+    font-size: 1.2rem;
+  }
+  
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    padding: 6px 8px;
+    font-size: 0.8rem;
+  }
+  
+  .radio-group {
+    gap: 2px;
+    margin-top: 4px;
+  }
+  
+  .radio-label {
+    padding: 2px 0;
+    font-size: 0.8rem;
+    min-height: 36px;
+  }
+  
+  .radio-label input[type="radio"] {
+    margin-right: 6px;
+    min-width: 14px;
+    min-height: 14px;
+  }
+  
+  .btn {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+}
+
+/* Touch-friendly improvements for mobile */
+@media (max-width: 600px)  {
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    min-height: 44px;
+  }
+  
+  .btn {
+    min-height: 44px;
+  }
+  
+  .checkbox-label {
+    min-height: 44px;
+    align-items: center;
+  }
+  
+  .radio-label {
+    min-height: 0;
+    align-items: center;
+  }
+}
+
+/* Landscape orientation adjustments for small devices */
+@media (max-width: 600px){
+  .onboarding-container {
+    padding: 4px;
+  }
+  .form-group input {
+    min-height: 0 ;
+    height: 25px !important;
+  }
+  .header {
+    padding: 20px 20px !important;
+  }
+  
+  .header h1 {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+  }
+  
+  .step-content {
+    margin-bottom: 16px;
+  }
+  
+  .button-group {
+    margin-top: 16px;
+  }
+}
